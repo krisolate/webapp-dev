@@ -30,5 +30,8 @@ export default createStore({
       await requestPost("", "DELETE");
       commit("setPosts", []);
     },
+    clearPosts({ commit }) {
+      commit("setPosts", []);
+    },
   },
 });

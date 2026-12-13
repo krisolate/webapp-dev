@@ -37,7 +37,7 @@ function removeAll() {
 function logout() {
   run(async () => {
     await auth("logout", {});
-    store.commit("setPosts", []);
+    await store.dispatch("clearPosts");
     await router.replace("/login");
   });
 }
